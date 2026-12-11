@@ -121,17 +121,9 @@ managed=$(cat <<'CHEZMOI_MANAGED_JSON'
     "refreshInterval": 60
   },
   "enabledPlugins": {
-    "skill-creator@claude-plugins-official": false,
-    "eli5@claude-community": true
+    "skill-creator@claude-plugins-official": false
   },
-  "extraKnownMarketplaces": {
-    "claude-community": {
-      "source": {
-        "source": "github",
-        "repo": "anthropics/claude-plugins-community"
-      }
-    }
-  },
+  "extraKnownMarketplaces": {},
   "feedbackDrafts": "off",
   "autoMode": {
     "environment": [
